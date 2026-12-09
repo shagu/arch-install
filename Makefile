@@ -1,5 +1,11 @@
 all: default ssh
 
+clean:
+	rm -rf archiso
+	rm -rf out
+	rm -rf arch-install*iso
+	rm -rf /tmp/archiso-work*
+
 default:
 	rm -rf archiso
 	cp -r /usr/share/archiso/configs/releng/ archiso
